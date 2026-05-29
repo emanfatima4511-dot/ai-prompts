@@ -98,8 +98,4 @@ Write a professional LinkedIn post about starting a MERN Stack internship.
 
 To build a professional online presence and network with industry professionals.
 
----
 
-# Conclusion
-
-The "What to Do, How to Do, and Why to Do" framework helps create clear and effective prompts. By specifying the task, process, and purpose, AI systems can generate more accurate, relevant, and useful responses.
